@@ -9,18 +9,17 @@ public class Instalacion {
     public int hora;
     public boolean disponible;
 
-    public float calcularPrecio(int horas) {
+    public float calcularPrecio(int hora) {
         float precio = 15;
-        return ((precio * horas)/21);
+        return ((precio * hora)/21);
     }
     
     public boolean cambiarDisponibilidad(boolean disponible){
         return disponible = false; 
     }
 
-    @Override
-    public String toString() {
-        return "Instalacion: " + nombre + "\nTipo = " + tipo + "\nPrecio por hora: " + calcularPrecio + "\nDisponibilidad: " + disponible;
+    public String mostrarInformacion() {
+        return "Instalacion: " + nombre + "\nTipo = " + tipo + "\nPrecio por hora: " + calcularPrecio(hora) + "\nDisponibilidad: " + disponible;
     }
 
 }

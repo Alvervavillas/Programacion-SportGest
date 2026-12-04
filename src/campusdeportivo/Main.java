@@ -5,13 +5,13 @@ public class Main {
         
         System.out.println("Instalaciones:");
         Instalacion p1 = new Instalacion();
-        System.out.println(p1.toString());
+        System.out.println(p1.mostrarInformacion());
         System.out.println("-------------------");
         Instalacion p2 = new Instalacion();
-        System.out.println(p2.toString());
+        System.out.println(p2.mostrarInformacion());
         System.out.println("-------------------");
         Instalacion p3 = new Instalacion();
-        System.out.println(p3.toString());
+        System.out.println(p3.mostrarInformacion());
         System.out.println("-------------------");
     }
 }
