@@ -42,6 +42,10 @@ public class Reserva {
     public void setHoraInicio(LocalTime horaInicio) {
         this.horaInicio = horaInicio;
     }
+    
+    public LocalTime getHoraFin(LocalTime horaInicio, int duracion) {
+        return horaInicio.plusHours(duracion);
+    }
 
     public int getDuracion() {
         return duracion;
@@ -51,5 +55,12 @@ public class Reserva {
         this.duracion = duracion;
     }
     
+    public static double calcularPrecio(int duracion, double PrecioHora){
+        return (PrecioHora * duracion);
+    }
     
+    public String mostrarInformacion() {
+        return "Reserva: " + codigo + "\nCliente = " + nombreCliente + "\nFecha: " + fecha + "\nTiempo: " + horaInicio + ":" + getHoraFin(horaInicio, duracion) + "\nDuracion: " + duracion;
+    }
 }
+

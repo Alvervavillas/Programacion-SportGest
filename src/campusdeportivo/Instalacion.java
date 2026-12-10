@@ -2,19 +2,19 @@ package campusdeportivo;
 
 public class Instalacion {
 
-    static private int IVA = 21;
+    final private int IVA = 21;
     static private int numeroInstalaciones;
 
     private String nombre;
     private String tipo;
-    private int precioHora;
+    private double precioHora;
     private boolean disponible;
     
-    public Instalacion(String nombre, String tipo, int precioHora) {
+    public Instalacion(String nombre, String tipo, double precioHora) {
     this.nombre = nombre;
     this.tipo = tipo;
     this.precioHora = precioHora;
-}
+    }
 
     public void setNombre(String nombre) {
         this.nombre = nombre;
@@ -23,21 +23,13 @@ public class Instalacion {
     public void setTipo(String tipo) {
         this.tipo = tipo;
     }
-
-    public void setPrecioHora(int precioHora) {
+    
+    public void setPrecioHora(double precioHora) {
         if (precioHora <= 0) {
             this.precioHora = 0;
         } else {
             this.precioHora = precioHora;
         }
-    }
-
-    public static int getIVA() {
-        return IVA;
-    }
-
-    public static void setIVA(int IVA) {
-        Instalacion.IVA = IVA;
     }
 
     public static int getNumeroInstalaciones() {
@@ -58,6 +50,14 @@ public class Instalacion {
 
     public void setDisponibilidad(boolean disponible) {
         this.disponible = disponible;
+    }
+    
+     public double getPrecioHora() {
+        return precioHora;
+    }
+    
+    public static void cambiarDisponibilidad(boolean disponible){
+        
     }
 
     public String mostrarInformacion() {
