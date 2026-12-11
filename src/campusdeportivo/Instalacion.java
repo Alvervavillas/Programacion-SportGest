@@ -11,9 +11,10 @@ public class Instalacion {
     private boolean disponible;
     
     public Instalacion(String nombre, String tipo, double precioHora) {
-    this.nombre = nombre;
-    this.tipo = tipo;
-    this.precioHora = precioHora;
+        this.nombre = nombre;
+        this.tipo = tipo;
+        this.precioHora = precioHora;
+        numeroInstalaciones++;
     }
 
     public void setNombre(String nombre) {
